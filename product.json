@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Air Max 90",
+    "price": 120,
+    "image": "https://i.imgur.com/0nPxTnN.png"
+  },
+  {
+    "id": 2,
+    "name": "Adidas Yeezy Boost 350",
+    "price": 220,
+    "image": "https://i.imgur.com/0xKhZQf.png"
+  },
+  {
+    "id": 3,
+    "name": "Puma Suede Classic",
+    "price": 75,
+    "image": "https://i.imgur.com/fS4xHRI.png"
+  }
+]
+
+
+
